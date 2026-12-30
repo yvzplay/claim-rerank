@@ -6,6 +6,8 @@ Code and benchmark data (**EP-Claim1-XY**) for
 > *Bilişim Teknolojileri Dergisi* (International Journal of Informatics Technologies), 19 (100th Anniversary Special Issue), 35-49, 2026.
 > [doi.org/10.17671/gazibtd.2092172](https://doi.org/10.17671/gazibtd.2092172)
 
+Archived version of this repository: [doi.org/10.5281/zenodo.25781748](https://doi.org/10.5281/zenodo.25781748). For citations, please use the article.
+
 (Turkish title: *Patent Araştırmasında İstem Temelli Erişim: Sınıflandırma Bilgisiyle Yeniden Sıralama*).
 
 **Task.** Given the first claim of a European patent application, rank the documents cited as X or Y for claim 1 in the
