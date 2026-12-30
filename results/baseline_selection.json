@@ -1,0 +1,2392 @@
+{
+ "recall_at_5": {
+  "F24": {
+   "queries": 59,
+   "BM25_passage": 0.3192090395480226,
+   "BM25_full_text": 0.37146892655367236,
+   "BM25_passage_k0.9_b0.4": 0.3192090395480226,
+   "PaECTER": 0.4901129943502824,
+   "RRF": 0.39406779661016944
+  },
+  "F16K": {
+   "queries": 60,
+   "BM25_passage": 0.24166666666666667,
+   "BM25_full_text": 0.275,
+   "BM25_passage_k0.9_b0.4": 0.25833333333333336,
+   "PaECTER": 0.3555555555555555,
+   "RRF": 0.2972222222222223
+  }
+ },
+ "differences": {
+  "F24": {
+   "PaECTER-BM25_passage": {
+    "diff": 0.17090395480225987,
+    "ci95": [
+     0.05649717514124294,
+     0.2909604519774011
+    ]
+   },
+   "without_focal": {
+    "queries": 50,
+    "diff": 0.175,
+    "ci95": [
+     0.04166666666666666,
+     0.30499999999999994
+    ]
+   }
+  },
+  "F16K": {
+   "PaECTER-BM25_passage": {
+    "diff": 0.1138888888888889,
+    "ci95": [
+     0.002777777777777781,
+     0.22777777777777777
+    ]
+   },
+   "without_focal": {
+    "queries": 51,
+    "diff": 0.14705882352941177,
+    "ci95": [
+     0.02287581699346405,
+     0.27450980392156865
+    ]
+   }
+  }
+ },
+ "PaECTER-BM25_full_text": {
+  "diff": 0.09959981167608287,
+  "ci95": [
+   0.008286252354048968,
+   0.1933657015065913
+  ]
+ },
+ "ranks": {
+  "F24": {
+   "EP2950067": {
+    "BM25_passage": [
+     235
+    ],
+    "BM25_full_text": [
+     18
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     232
+    ],
+    "PaECTER": [
+     2
+    ],
+    "RRF": [
+     16
+    ]
+   },
+   "EP3101346": {
+    "BM25_passage": [
+     19,
+     13,
+     46
+    ],
+    "BM25_full_text": [
+     75,
+     20,
+     9
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     24,
+     8,
+     62
+    ],
+    "PaECTER": [
+     10,
+     3,
+     16
+    ],
+    "RRF": [
+     7,
+     4,
+     18
+    ]
+   },
+   "EP3543390": {
+    "BM25_passage": [
+     455
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     364
+    ],
+    "PaECTER": [
+     274
+    ],
+    "RRF": [
+     362
+    ]
+   },
+   "EP3263992": {
+    "BM25_passage": [
+     3,
+     14
+    ],
+    "BM25_full_text": [
+     1,
+     30
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     3,
+     14
+    ],
+    "PaECTER": [
+     1,
+     4
+    ],
+    "RRF": [
+     1,
+     2
+    ]
+   },
+   "EP3333490": {
+    "BM25_passage": [
+     22,
+     1,
+     869
+    ],
+    "BM25_full_text": [
+     61,
+     7,
+     825
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     25,
+     1,
+     848
+    ],
+    "PaECTER": [
+     4,
+     1,
+     717
+    ],
+    "RRF": [
+     8,
+     1,
+     843
+    ]
+   },
+   "EP3112757": {
+    "BM25_passage": [
+     84
+    ],
+    "BM25_full_text": [
+     304
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     88
+    ],
+    "PaECTER": [
+     4
+    ],
+    "RRF": [
+     22
+    ]
+   },
+   "EP3392571": {
+    "BM25_passage": [
+     9
+    ],
+    "BM25_full_text": [
+     9
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     10
+    ],
+    "PaECTER": [
+     8
+    ],
+    "RRF": [
+     10
+    ]
+   },
+   "EP3037672": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     2
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     20
+    ],
+    "RRF": [
+     5
+    ]
+   },
+   "EP3531023": {
+    "BM25_passage": [
+     153,
+     1
+    ],
+    "BM25_full_text": [
+     7,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     140,
+     1
+    ],
+    "PaECTER": [
+     14,
+     3
+    ],
+    "RRF": [
+     24,
+     1
+    ]
+   },
+   "EP3358262": {
+    "BM25_passage": [
+     101,
+     380
+    ],
+    "BM25_full_text": [
+     165,
+     263
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     90,
+     379
+    ],
+    "PaECTER": [
+     448,
+     337
+    ],
+    "RRF": [
+     194,
+     399
+    ]
+   },
+   "EP3399234": {
+    "BM25_passage": [
+     187
+    ],
+    "BM25_full_text": [
+     2
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     173
+    ],
+    "PaECTER": [
+     5
+    ],
+    "RRF": [
+     25
+    ]
+   },
+   "EP3699153": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     3
+    ],
+    "PaECTER": [
+     3
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3089549": {
+    "BM25_passage": [
+     3
+    ],
+    "BM25_full_text": [
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     3
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3517842": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     16
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP2851620": {
+    "BM25_passage": [
+     35
+    ],
+    "BM25_full_text": [
+     34
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     38
+    ],
+    "PaECTER": [
+     2
+    ],
+    "RRF": [
+     9
+    ]
+   },
+   "EP3141819": {
+    "BM25_passage": [
+     144,
+     40,
+     95
+    ],
+    "BM25_full_text": [
+     220,
+     50,
+     34
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     147,
+     37,
+     85
+    ],
+    "PaECTER": [
+     9,
+     1,
+     8
+    ],
+    "RRF": [
+     36,
+     8,
+     29
+    ]
+   },
+   "EP3666138": {
+    "BM25_passage": [
+     8
+    ],
+    "BM25_full_text": [
+     16
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     9
+    ],
+    "PaECTER": [
+     66
+    ],
+    "RRF": [
+     9
+    ]
+   },
+   "EP3165828": {
+    "BM25_passage": [
+     31,
+     2,
+     34
+    ],
+    "BM25_full_text": [
+     8,
+     1,
+     18
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     34,
+     3,
+     37
+    ],
+    "PaECTER": [
+     4,
+     1,
+     2
+    ],
+    "RRF": [
+     8,
+     1,
+     7
+    ]
+   },
+   "EP3470736": {
+    "BM25_passage": [
+     3
+    ],
+    "BM25_full_text": [
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     2
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3557132": {
+    "BM25_passage": [
+     43,
+     60
+    ],
+    "BM25_full_text": [
+     2,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     41,
+     71
+    ],
+    "PaECTER": [
+     31,
+     3
+    ],
+    "RRF": [
+     25,
+     7
+    ]
+   },
+   "EP3401605": {
+    "BM25_passage": [
+     4,
+     6
+    ],
+    "BM25_full_text": [
+     7,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     5,
+     6
+    ],
+    "PaECTER": [
+     1,
+     2
+    ],
+    "RRF": [
+     1,
+     4
+    ]
+   },
+   "EP3477206": {
+    "BM25_passage": [
+     4,
+     12
+    ],
+    "BM25_full_text": [
+     2,
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     4,
+     11
+    ],
+    "PaECTER": [
+     8,
+     4
+    ],
+    "RRF": [
+     3,
+     5
+    ]
+   },
+   "EP3040623": {
+    "BM25_passage": [
+     773
+    ],
+    "BM25_full_text": [
+     501
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     773
+    ],
+    "PaECTER": [
+     9
+    ],
+    "RRF": [
+     53
+    ]
+   },
+   "EP3263991": {
+    "BM25_passage": [
+     388,
+     284
+    ],
+    "BM25_full_text": [
+     455,
+     535
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     356,
+     271
+    ],
+    "PaECTER": [
+     11,
+     3
+    ],
+    "RRF": [
+     37,
+     22
+    ]
+   },
+   "EP2848866": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3165829": {
+    "BM25_passage": [
+     25
+    ],
+    "BM25_full_text": [
+     136
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     34
+    ],
+    "PaECTER": [
+     14
+    ],
+    "RRF": [
+     9
+    ]
+   },
+   "EP3742056": {
+    "BM25_passage": [
+     356
+    ],
+    "BM25_full_text": [
+     106
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     349
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     42
+    ]
+   },
+   "EP3677842": {
+    "BM25_passage": [
+     18
+    ],
+    "BM25_full_text": [
+     2
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     17
+    ],
+    "PaECTER": [
+     3
+    ],
+    "RRF": [
+     7
+    ]
+   },
+   "EP3293457": {
+    "BM25_passage": [
+     12
+    ],
+    "BM25_full_text": [
+     54
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     12
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3680561": {
+    "BM25_passage": [
+     49
+    ],
+    "BM25_full_text": [
+     50
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     55
+    ],
+    "PaECTER": [
+     171
+    ],
+    "RRF": [
+     84
+    ]
+   },
+   "EP3742052": {
+    "BM25_passage": [
+     54
+    ],
+    "BM25_full_text": [
+     40
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     66
+    ],
+    "PaECTER": [
+     9
+    ],
+    "RRF": [
+     10
+    ]
+   },
+   "EP3054207": {
+    "BM25_passage": [
+     9
+    ],
+    "BM25_full_text": [
+     18
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     10
+    ],
+    "PaECTER": [
+     19
+    ],
+    "RRF": [
+     6
+    ]
+   },
+   "EP3270065": {
+    "BM25_passage": [
+     4,
+     11
+    ],
+    "BM25_full_text": [
+     1,
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     4,
+     11
+    ],
+    "PaECTER": [
+     10,
+     5
+    ],
+    "RRF": [
+     2,
+     5
+    ]
+   },
+   "EP3336435": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     2
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3188571": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     9
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3176508": {
+    "BM25_passage": [
+     24
+    ],
+    "BM25_full_text": [
+     26
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     20
+    ],
+    "PaECTER": [
+     176
+    ],
+    "RRF": [
+     50
+    ]
+   },
+   "EP3667177": {
+    "BM25_passage": [
+     1,
+     17
+    ],
+    "BM25_full_text": [
+     1,
+     2
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1,
+     18
+    ],
+    "PaECTER": [
+     76,
+     92
+    ],
+    "RRF": [
+     12,
+     27
+    ]
+   },
+   "EP3273166": {
+    "BM25_passage": [
+     4
+    ],
+    "BM25_full_text": [
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     4
+    ],
+    "PaECTER": [
+     4
+    ],
+    "RRF": [
+     3
+    ]
+   },
+   "EP3564588": {
+    "BM25_passage": [
+     57
+    ],
+    "BM25_full_text": [
+     184
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     54
+    ],
+    "PaECTER": [
+     99
+    ],
+    "RRF": [
+     61
+    ]
+   },
+   "EP3492816": {
+    "BM25_passage": [
+     49
+    ],
+    "BM25_full_text": [
+     59
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     57
+    ],
+    "PaECTER": [
+     157
+    ],
+    "RRF": [
+     85
+    ]
+   },
+   "EP3667172": {
+    "BM25_passage": [
+     221,
+     45
+    ],
+    "BM25_full_text": [
+     167,
+     11
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     263,
+     48
+    ],
+    "PaECTER": [
+     2,
+     9
+    ],
+    "RRF": [
+     22,
+     12
+    ]
+   },
+   "EP3599428": {
+    "BM25_passage": [
+     79,
+     73
+    ],
+    "BM25_full_text": [
+     35,
+     60
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     74,
+     61
+    ],
+    "PaECTER": [
+     1,
+     12
+    ],
+    "RRF": [
+     10,
+     18
+    ]
+   },
+   "EP3382282": {
+    "BM25_passage": [
+     5
+    ],
+    "BM25_full_text": [
+     63
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     5
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP2873932": {
+    "BM25_passage": [
+     2,
+     1
+    ],
+    "BM25_full_text": [
+     2,
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2,
+     1
+    ],
+    "PaECTER": [
+     2,
+     1
+    ],
+    "RRF": [
+     2,
+     1
+    ]
+   },
+   "EP2993416": {
+    "BM25_passage": [
+     64,
+     55,
+     3
+    ],
+    "BM25_full_text": [
+     33,
+     80,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     62,
+     54,
+     2
+    ],
+    "PaECTER": [
+     42,
+     117,
+     8
+    ],
+    "RRF": [
+     42,
+     74,
+     5
+    ]
+   },
+   "EP3246632": {
+    "BM25_passage": [
+     113
+    ],
+    "BM25_full_text": [
+     47
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     107
+    ],
+    "PaECTER": [
+     27
+    ],
+    "RRF": [
+     42
+    ]
+   },
+   "EP3557135": {
+    "BM25_passage": [
+     85,
+     2
+    ],
+    "BM25_full_text": [
+     240,
+     18
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     81,
+     2
+    ],
+    "PaECTER": [
+     26,
+     1
+    ],
+    "RRF": [
+     36,
+     1
+    ]
+   },
+   "EP3680562": {
+    "BM25_passage": [
+     40
+    ],
+    "BM25_full_text": [
+     92
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     30
+    ],
+    "PaECTER": [
+     312
+    ],
+    "RRF": [
+     89
+    ]
+   },
+   "EP3689746": {
+    "BM25_passage": [
+     1,
+     3,
+     71
+    ],
+    "BM25_full_text": [
+     2,
+     1,
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1,
+     2,
+     70
+    ],
+    "PaECTER": [
+     1,
+     6,
+     40
+    ],
+    "RRF": [
+     1,
+     3,
+     33
+    ]
+   },
+   "EP3726143": {
+    "BM25_passage": [
+     3
+    ],
+    "BM25_full_text": [
+     7
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     26
+    ],
+    "RRF": [
+     5
+    ]
+   },
+   "EP3104085": {
+    "BM25_passage": [
+     40,
+     348,
+     552,
+     347
+    ],
+    "BM25_full_text": [
+     5,
+     159,
+     491,
+     42
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     29,
+     342,
+     587,
+     304
+    ],
+    "PaECTER": [
+     5,
+     1,
+     26,
+     3
+    ],
+    "RRF": [
+     4,
+     18,
+     92,
+     20
+    ]
+   },
+   "EP3581851": {
+    "BM25_passage": [
+     153
+    ],
+    "BM25_full_text": [
+     115
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     141
+    ],
+    "PaECTER": [
+     26
+    ],
+    "RRF": [
+     41
+    ]
+   },
+   "EP3702676": {
+    "BM25_passage": [
+     9,
+     3,
+     16
+    ],
+    "BM25_full_text": [
+     9,
+     4,
+     8
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     10,
+     3,
+     16
+    ],
+    "PaECTER": [
+     1,
+     3,
+     9
+    ],
+    "RRF": [
+     4,
+     2,
+     10
+    ]
+   },
+   "EP3734165": {
+    "BM25_passage": [
+     12
+    ],
+    "BM25_full_text": [
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     16
+    ],
+    "PaECTER": [
+     23
+    ],
+    "RRF": [
+     8
+    ]
+   },
+   "EP3708004": {
+    "BM25_passage": [
+     6,
+     537
+    ],
+    "BM25_full_text": [
+     20,
+     288
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     9,
+     533
+    ],
+    "PaECTER": [
+     1,
+     219
+    ],
+    "RRF": [
+     1,
+     341
+    ]
+   },
+   "EP3758439": {
+    "BM25_passage": [
+     31,
+     26
+    ],
+    "BM25_full_text": [
+     6,
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     24,
+     32
+    ],
+    "PaECTER": [
+     9,
+     2
+    ],
+    "RRF": [
+     13,
+     6
+    ]
+   },
+   "EP3667173": {
+    "BM25_passage": [
+     13,
+     5,
+     15
+    ],
+    "BM25_full_text": [
+     4,
+     7,
+     5
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     10,
+     4,
+     15
+    ],
+    "PaECTER": [
+     3,
+     8,
+     6
+    ],
+    "RRF": [
+     7,
+     5,
+     10
+    ]
+   },
+   "EP3508793": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     10
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3702681": {
+    "BM25_passage": [
+     231,
+     10
+    ],
+    "BM25_full_text": [
+     113,
+     21
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     230,
+     12
+    ],
+    "PaECTER": [
+     144,
+     1
+    ],
+    "RRF": [
+     183,
+     3
+    ]
+   }
+  },
+  "F16K": {
+   "EP3495665": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3406948": {
+    "BM25_passage": [
+     7,
+     24
+    ],
+    "BM25_full_text": [
+     10,
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     7,
+     26
+    ],
+    "PaECTER": [
+     1,
+     2
+    ],
+    "RRF": [
+     1,
+     5
+    ]
+   },
+   "EP3073161": {
+    "BM25_passage": [
+     209
+    ],
+    "BM25_full_text": [
+     135
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     193
+    ],
+    "PaECTER": [
+     5
+    ],
+    "RRF": [
+     28
+    ]
+   },
+   "EP3726112": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3736475": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3543573": {
+    "BM25_passage": [
+     1,
+     4
+    ],
+    "BM25_full_text": [
+     2,
+     23
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1,
+     4
+    ],
+    "PaECTER": [
+     3,
+     6
+    ],
+    "RRF": [
+     2,
+     3
+    ]
+   },
+   "EP3734126": {
+    "BM25_passage": [
+     283,
+     62
+    ],
+    "BM25_full_text": [
+     131,
+     37
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     251,
+     48
+    ],
+    "PaECTER": [
+     329,
+     19
+    ],
+    "RRF": [
+     343,
+     22
+    ]
+   },
+   "EP2902682": {
+    "BM25_passage": [
+     27
+    ],
+    "BM25_full_text": [
+     48
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     22
+    ],
+    "PaECTER": [
+     4
+    ],
+    "RRF": [
+     8
+    ]
+   },
+   "EP3348886": {
+    "BM25_passage": [
+     2,
+     4
+    ],
+    "BM25_full_text": [
+     1,
+     9
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     3,
+     4
+    ],
+    "PaECTER": [
+     2,
+     1
+    ],
+    "RRF": [
+     1,
+     2
+    ]
+   },
+   "EP3385583": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     8
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3575645": {
+    "BM25_passage": [
+     241
+    ],
+    "BM25_full_text": [
+     237
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     263
+    ],
+    "PaECTER": [
+     205
+    ],
+    "RRF": [
+     254
+    ]
+   },
+   "EP3696387": {
+    "BM25_passage": [
+     9,
+     3
+    ],
+    "BM25_full_text": [
+     6,
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     8,
+     2
+    ],
+    "PaECTER": [
+     10,
+     1
+    ],
+    "RRF": [
+     7,
+     2
+    ]
+   },
+   "EP2902678": {
+    "BM25_passage": [
+     8
+    ],
+    "BM25_full_text": [
+     7
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     4
+    ],
+    "PaECTER": [
+     109
+    ],
+    "RRF": [
+     24
+    ]
+   },
+   "EP3505802": {
+    "BM25_passage": [
+     114
+    ],
+    "BM25_full_text": [
+     48
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     99
+    ],
+    "PaECTER": [
+     625
+    ],
+    "RRF": [
+     250
+    ]
+   },
+   "EP3667678": {
+    "BM25_passage": [
+     13
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     12
+    ],
+    "PaECTER": [
+     43
+    ],
+    "RRF": [
+     10
+    ]
+   },
+   "EP3530995": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     2
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     2
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP2940356": {
+    "BM25_passage": [
+     309
+    ],
+    "BM25_full_text": [
+     79
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     307
+    ],
+    "PaECTER": [
+     114
+    ],
+    "RRF": [
+     186
+    ]
+   },
+   "EP3203348": {
+    "BM25_passage": [
+     242
+    ],
+    "BM25_full_text": [
+     290
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     227
+    ],
+    "PaECTER": [
+     216
+    ],
+    "RRF": [
+     257
+    ]
+   },
+   "EP3680523": {
+    "BM25_passage": [
+     254
+    ],
+    "BM25_full_text": [
+     367
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     220
+    ],
+    "PaECTER": [
+     222
+    ],
+    "RRF": [
+     273
+    ]
+   },
+   "EP3671073": {
+    "BM25_passage": [
+     3
+    ],
+    "BM25_full_text": [
+     3
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     3
+    ],
+    "PaECTER": [
+     17
+    ],
+    "RRF": [
+     4
+    ]
+   },
+   "EP3372875": {
+    "BM25_passage": [
+     262,
+     440
+    ],
+    "BM25_full_text": [
+     206,
+     180
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     277,
+     427
+    ],
+    "PaECTER": [
+     18,
+     31
+    ],
+    "RRF": [
+     57,
+     90
+    ]
+   },
+   "EP3211309": {
+    "BM25_passage": [
+     109,
+     16
+    ],
+    "BM25_full_text": [
+     161,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     109,
+     14
+    ],
+    "PaECTER": [
+     4,
+     5
+    ],
+    "RRF": [
+     18,
+     7
+    ]
+   },
+   "EP3219915": {
+    "BM25_passage": [
+     317,
+     362
+    ],
+    "BM25_full_text": [
+     242,
+     17
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     298,
+     373
+    ],
+    "PaECTER": [
+     79,
+     93
+    ],
+    "RRF": [
+     147,
+     173
+    ]
+   },
+   "EP2937603": {
+    "BM25_passage": [
+     52
+    ],
+    "BM25_full_text": [
+     130
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     42
+    ],
+    "PaECTER": [
+     137
+    ],
+    "RRF": [
+     78
+    ]
+   },
+   "EP3040588": {
+    "BM25_passage": [
+     1,
+     10
+    ],
+    "BM25_full_text": [
+     2,
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1,
+     10
+    ],
+    "PaECTER": [
+     1,
+     6
+    ],
+    "RRF": [
+     1,
+     3
+    ]
+   },
+   "EP3502530": {
+    "BM25_passage": [
+     645,
+     11,
+     171
+    ],
+    "BM25_full_text": [
+     529,
+     13,
+     215
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     635,
+     7,
+     151
+    ],
+    "PaECTER": [
+     334,
+     6,
+     138
+    ],
+    "RRF": [
+     518,
+     1,
+     159
+    ]
+   },
+   "EP3203123": {
+    "BM25_passage": [
+     56,
+     121
+    ],
+    "BM25_full_text": [
+     144,
+     52
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     54,
+     123
+    ],
+    "PaECTER": [
+     5,
+     12
+    ],
+    "RRF": [
+     9,
+     28
+    ]
+   },
+   "EP3534048": {
+    "BM25_passage": [
+     28,
+     300
+    ],
+    "BM25_full_text": [
+     4,
+     181
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     41,
+     300
+    ],
+    "PaECTER": [
+     559,
+     38
+    ],
+    "RRF": [
+     92,
+     91
+    ]
+   },
+   "EP3258147": {
+    "BM25_passage": [
+     129,
+     9
+    ],
+    "BM25_full_text": [
+     251,
+     12
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     117,
+     12
+    ],
+    "PaECTER": [
+     141,
+     7
+    ],
+    "RRF": [
+     131,
+     3
+    ]
+   },
+   "EP2952794": {
+    "BM25_passage": [
+     26,
+     303
+    ],
+    "BM25_full_text": [
+     40,
+     263
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     19,
+     313
+    ],
+    "PaECTER": [
+     82,
+     166
+    ],
+    "RRF": [
+     36,
+     246
+    ]
+   },
+   "EP3067612": {
+    "BM25_passage": [
+     58
+    ],
+    "BM25_full_text": [
+     296
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     80
+    ],
+    "PaECTER": [
+     6
+    ],
+    "RRF": [
+     15
+    ]
+   },
+   "EP3193060": {
+    "BM25_passage": [
+     79
+    ],
+    "BM25_full_text": [
+     54
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     81
+    ],
+    "PaECTER": [
+     47
+    ],
+    "RRF": [
+     44
+    ]
+   },
+   "EP2878869": {
+    "BM25_passage": [
+     1,
+     405
+    ],
+    "BM25_full_text": [
+     2,
+     342
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2,
+     400
+    ],
+    "PaECTER": [
+     1,
+     121
+    ],
+    "RRF": [
+     1,
+     234
+    ]
+   },
+   "EP3699087": {
+    "BM25_passage": [
+     1,
+     76
+    ],
+    "BM25_full_text": [
+     3,
+     127
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1,
+     89
+    ],
+    "PaECTER": [
+     1,
+     360
+    ],
+    "RRF": [
+     1,
+     158
+    ]
+   },
+   "EP3045793": {
+    "BM25_passage": [
+     148,
+     172,
+     78
+    ],
+    "BM25_full_text": [
+     274,
+     253,
+     84
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     141,
+     189,
+     72
+    ],
+    "PaECTER": [
+     12,
+     32,
+     2
+    ],
+    "RRF": [
+     36,
+     68,
+     14
+    ]
+   },
+   "EP3734125": {
+    "BM25_passage": [
+     38
+    ],
+    "BM25_full_text": [
+     92
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     29
+    ],
+    "PaECTER": [
+     402
+    ],
+    "RRF": [
+     84
+    ]
+   },
+   "EP3404300": {
+    "BM25_passage": [
+     405
+    ],
+    "BM25_full_text": [
+     408
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     389
+    ],
+    "PaECTER": [
+     21
+    ],
+    "RRF": [
+     69
+    ]
+   },
+   "EP3714919": {
+    "BM25_passage": [
+     58,
+     1,
+     2
+    ],
+    "BM25_full_text": [
+     2,
+     1,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     43,
+     1,
+     2
+    ],
+    "PaECTER": [
+     339,
+     384,
+     314
+    ],
+    "RRF": [
+     124,
+     21,
+     17
+    ]
+   },
+   "EP3106724": {
+    "BM25_passage": [
+     38
+    ],
+    "BM25_full_text": [
+     21
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     37
+    ],
+    "PaECTER": [
+     10
+    ],
+    "RRF": [
+     7
+    ]
+   },
+   "EP3403934": {
+    "BM25_passage": [
+     6
+    ],
+    "BM25_full_text": [
+     23
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     5
+    ],
+    "PaECTER": [
+     35
+    ],
+    "RRF": [
+     7
+    ]
+   },
+   "EP3381643": {
+    "BM25_passage": [
+     123
+    ],
+    "BM25_full_text": [
+     31
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     119
+    ],
+    "PaECTER": [
+     446
+    ],
+    "RRF": [
+     221
+    ]
+   },
+   "EP3557115": {
+    "BM25_passage": [
+     1
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     1
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     1
+    ]
+   },
+   "EP3714745": {
+    "BM25_passage": [
+     71
+    ],
+    "BM25_full_text": [
+     116
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     81
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     9
+    ]
+   },
+   "EP2930409": {
+    "BM25_passage": [
+     213
+    ],
+    "BM25_full_text": [
+     265
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     208
+    ],
+    "PaECTER": [
+     25
+    ],
+    "RRF": [
+     59
+    ]
+   },
+   "EP3045791": {
+    "BM25_passage": [
+     78
+    ],
+    "BM25_full_text": [
+     299
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     87
+    ],
+    "PaECTER": [
+     19
+    ],
+    "RRF": [
+     27
+    ]
+   },
+   "EP3109521": {
+    "BM25_passage": [
+     303
+    ],
+    "BM25_full_text": [
+     340
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     290
+    ],
+    "PaECTER": [
+     23
+    ],
+    "RRF": [
+     64
+    ]
+   },
+   "EP3358147": {
+    "BM25_passage": [
+     137,
+     1
+    ],
+    "BM25_full_text": [
+     34,
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     124,
+     1
+    ],
+    "PaECTER": [
+     28,
+     7
+    ],
+    "RRF": [
+     54,
+     2
+    ]
+   },
+   "EP3199775": {
+    "BM25_passage": [
+     13
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     14
+    ],
+    "PaECTER": [
+     4
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3106200": {
+    "BM25_passage": [
+     42
+    ],
+    "BM25_full_text": [
+     1
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     47
+    ],
+    "PaECTER": [
+     14
+    ],
+    "RRF": [
+     7
+    ]
+   },
+   "EP2930427": {
+    "BM25_passage": [
+     5,
+     8,
+     14
+    ],
+    "BM25_full_text": [
+     15,
+     11,
+     6
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     5,
+     8,
+     18
+    ],
+    "PaECTER": [
+     5,
+     2,
+     4
+    ],
+    "RRF": [
+     2,
+     1,
+     5
+    ]
+   },
+   "EP3032173": {
+    "BM25_passage": [
+     3
+    ],
+    "BM25_full_text": [
+     56
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     6
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP3744405": {
+    "BM25_passage": [
+     159
+    ],
+    "BM25_full_text": [
+     51
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     165
+    ],
+    "PaECTER": [
+     43
+    ],
+    "RRF": [
+     73
+    ]
+   },
+   "EP3193057": {
+    "BM25_passage": [
+     69
+    ],
+    "BM25_full_text": [
+     23
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     74
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     6
+    ]
+   },
+   "EP3193062": {
+    "BM25_passage": [
+     109
+    ],
+    "BM25_full_text": [
+     32
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     110
+    ],
+    "PaECTER": [
+     4
+    ],
+    "RRF": [
+     17
+    ]
+   },
+   "EP3101321": {
+    "BM25_passage": [
+     21
+    ],
+    "BM25_full_text": [
+     4
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     26
+    ],
+    "PaECTER": [
+     54
+    ],
+    "RRF": [
+     21
+    ]
+   },
+   "EP3581409": {
+    "BM25_passage": [
+     68
+    ],
+    "BM25_full_text": [
+     54
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     73
+    ],
+    "PaECTER": [
+     1
+    ],
+    "RRF": [
+     10
+    ]
+   },
+   "EP3511635": {
+    "BM25_passage": [
+     2
+    ],
+    "BM25_full_text": [
+     6
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     2
+    ],
+    "PaECTER": [
+     8
+    ],
+    "RRF": [
+     2
+    ]
+   },
+   "EP2910828": {
+    "BM25_passage": [
+     51,
+     6
+    ],
+    "BM25_full_text": [
+     19,
+     6
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     56,
+     6
+    ],
+    "PaECTER": [
+     37,
+     26
+    ],
+    "RRF": [
+     37,
+     13
+    ]
+   },
+   "EP3742030": {
+    "BM25_passage": [
+     87
+    ],
+    "BM25_full_text": [
+     396
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     97
+    ],
+    "PaECTER": [
+     11
+    ],
+    "RRF": [
+     25
+    ]
+   },
+   "EP3203127": {
+    "BM25_passage": [
+     75
+    ],
+    "BM25_full_text": [
+     360
+    ],
+    "BM25_passage_k0.9_b0.4": [
+     64
+    ],
+    "PaECTER": [
+     38
+    ],
+    "RRF": [
+     42
+    ]
+   }
+  }
+ }
+}

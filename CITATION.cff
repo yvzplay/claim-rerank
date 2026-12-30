@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or benchmark, please cite the article below."
+title: "EP-Claim1-XY: code and benchmark data for claim-based patent retrieval"
+type: software
+version: "1.0.0"
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/yvzplay/claim-rerank"
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Yavuz"
+    orcid: "https://orcid.org/0000-0002-8132-1994"
+  - family-names: "Üstündağ"
+    given-names: "Mutlu Tahsin"
+keywords:
+  - patent retrieval
+  - prior art search
+  - reranking
+  - patent classification
+  - information retrieval
+preferred-citation:
+  type: article
+  title: "Claim-Based Retrieval in Patent Search: Reranking with Classification Information"
+  authors:
+    - family-names: "Yılmaz"
+      given-names: "Yavuz"
+      orcid: "https://orcid.org/0000-0002-8132-1994"
+    - family-names: "Üstündağ"
+      given-names: "Mutlu Tahsin"
+  journal: "Bilişim Teknolojileri Dergisi"
+  volume: 19
+  issue: "100. Yıl Özel Sayısı"
+  start: 35
+  end: 49
+  year: 2026
+  doi: 10.17671/gazibtd.2092172

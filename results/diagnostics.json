@@ -1,0 +1,52 @@
+{
+ "overlap": {
+  "F24": {
+   "queries": 150,
+   "queries_in_training": 0,
+   "families_in_training": 0,
+   "unique_top40_candidates": 1299,
+   "candidates_seen_as_training_candidates": 975,
+   "unique_top40_references": 143,
+   "references_seen_as_training_candidates": 19,
+   "references_relevant_to_a_training_query": 5
+  },
+  "F16K": {
+   "queries": 150,
+   "queries_in_training": 0,
+   "families_in_training": 0,
+   "unique_top40_candidates": 805,
+   "candidates_seen_as_training_candidates": 322,
+   "unique_top40_references": 151,
+   "references_seen_as_training_candidates": 16,
+   "references_relevant_to_a_training_query": 0
+  }
+ },
+ "auc_added_references": {
+  "F24": {
+   "queries": 95,
+   "baseline": 0.7853726244515719,
+   "C": 0.8174490129753288,
+   "M1": 0.8643387460492722
+  },
+  "F16K": {
+   "queries": 85,
+   "baseline": 0.774914709473533,
+   "C": 0.8791077713136537,
+   "M1": 0.9100323206205561
+  }
+ },
+ "classification_sharing": {
+  "F24": {
+   "share_candidates_without_shared_code": 0.17266666666666666,
+   "reference_percentile": 0.7361577181208053,
+   "cpc_codes_per_query": 7.3133333333333335,
+   "baseline_r5": 0.397
+  },
+  "F16K": {
+   "share_candidates_without_shared_code": 0.4476666666666667,
+   "reference_percentile": 0.832142857142857,
+   "cpc_codes_per_query": 7.793333333333333,
+   "baseline_r5": 0.4122222222222222
+  }
+ }
+}

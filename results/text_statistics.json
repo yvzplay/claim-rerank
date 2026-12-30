@@ -1,0 +1,37 @@
+{
+ "table2": {
+  "train": {
+   "queries": 744,
+   "candidate_documents": 6170
+  },
+  "F24": {
+   "queries": 150,
+   "query_reference_pairs": 210,
+   "candidate_documents": 1634,
+   "recall_at_40": 0.7131111111111111
+  },
+  "F16K": {
+   "queries": 150,
+   "query_reference_pairs": 212,
+   "candidate_documents": 968,
+   "recall_at_40": 0.7044444444444444
+  }
+ },
+ "feature_correlations": {
+  "best_passage_similarity~baseline_rank": -0.9172576826001156,
+  "top3_mean~top10_mean": 0.9542466722176968,
+  "bm25_score~bm25_rank": -0.9524495255829131
+ },
+ "pool_entry": {
+  "F24": {
+   "references_entered_as_reference": 0.8389261744966443,
+   "mean_year_references": 2014.456375838926,
+   "mean_year_others": 2014.1057938813879
+  },
+  "F16K": {
+   "references_entered_as_reference": 0.7662337662337663,
+   "mean_year_references": 2009.2077922077922,
+   "mean_year_others": 2011.0639753677729
+  }
+ }
+}

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimrerank"
+version = "1.0.0"
+description = "Claim-based prior art retrieval: reranking PaECTER candidates with classification and lexical features"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["numpy", "scipy", "scikit-learn", "torch", "transformers", "matplotlib", "huggingface_hub"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
